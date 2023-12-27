@@ -307,7 +307,7 @@ GOOGLE DRIVE LINK: [Click](https://drive.google.com/drive/folders/1eaOVEZWI1OeAg
 
 ## Q7: LinkedIn Post
 
-LINKEDIN POST
+LINKEDIN POST: [Click](https://www.linkedin.com/posts/shreeraksha-senthil-kumar-7a2397264_devops-continuouslearning-gratitude-activity-7145825336612511744-36Sl?utm_source=share&utm_medium=member_desktop)
 
 ## Q8: Dev.to Post
 

@@ -383,3 +383,5 @@ STEP 5: This assumes that your package.json file has the necessary scripts for d
 
 
 ## Q6: Video Creation Assignment
+
+GOOGLE DRIVE LINK: [Click](https://drive.google.com/drive/folders/1eaOVEZWI1OeAglkHUFt153y0TCpNK2rs)
